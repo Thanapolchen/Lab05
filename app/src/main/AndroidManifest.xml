@@ -12,6 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Lab03">
         <activity
+            android:name=".DisplayNoteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotePage"
+            android:exported="false" />
+        <activity
+            android:name=".AboutMeAct"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

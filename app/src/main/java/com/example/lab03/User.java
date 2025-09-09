@@ -1,22 +1,32 @@
 package com.example.lab03;
 
-public class User {
-
+public abstract class User {
     //Attribute
-    String userName;
-    String gender;
-    int age;
-    String email;
-    String passcode;
+    String name;
+    String id ;
+
+    //getter method
+    public String getName(){
+        return  name;
+    }
+
+    public String getId(){
+        return id;
+    }
+
+    //setter method
+    public void setName(String newName){
+        this.name = newName;
+    }
+
+    public void setId(String newId){
+        this.id = newId;
+    }
 
     //Method
-    void showProfile(){
+    abstract public String  getSummary();
 
-    }
-    void showPasscode(){
-
-    }
-
+    //System.out.println(name+":"+id":");
 
 
 }
